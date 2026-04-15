@@ -1,0 +1,73 @@
+{
+  "last_updated": "2026-04-15",
+  "source": "Recalibrated for hierarchical threat modeling",
+  "vulnerabilities": [
+    {
+      "id": "CVE-PHISH",
+      "attack_type": "Phishing Attack",
+      "cvss_metrics": {
+        "base_score": 4.5,
+        "impact": 2.5,
+        "exploitability": 9.5
+      },
+      "attacker_cost": 1.0,
+      "defender_costs": {
+        "High Security": 3.0,
+        "Medium Security": 2.0,
+        "Low Security": 1.0
+      },
+      "effectiveness": {
+        "High Security": 0.95,
+        "Medium Security": 0.8,
+        "Low Security": 0.5
+      }
+    },
+    {
+      "id": "CVE-MALW",
+      "attack_type": "Malware Attack",
+      "cvss_metrics": {
+        "base_score": 7.0,
+        "impact": 5.5,
+        "exploitability": 6.0
+      },
+      "attacker_cost": 4.0,
+      "defender_costs": {
+        "High Security": 4.0,
+        "Medium Security": 2.5,
+        "Low Security": 1.5
+      },
+      "effectiveness": {
+        "High Security": 0.85,
+        "Medium Security": 0.6,
+        "Low Security": 0.25
+      }
+    },
+    {
+      "id": "CVE-DDOS",
+      "attack_type": "DDoS Attack",
+      "cvss_metrics": {
+        "base_score": 9.5,
+        "impact": 9.8,
+        "exploitability": 3.0
+      },
+      "attacker_cost": 8.0,
+      "defender_costs": {
+        "High Security": 5.0,
+        "Medium Security": 3.5,
+        "Low Security": 2.0
+      },
+      "effectiveness": {
+        "High Security": 0.9,
+        "Medium Security": 0.5,
+        "Low Security": 0.15
+      }
+    }
+  ],
+  "global_parameters": {
+    "organization_asset_value": 100,
+    "attacker_types": {
+      "Script Kiddie": { "cost_multiplier": 1.8, "benefit_multiplier": 0.6 },
+      "Professional APT": { "cost_multiplier": 0.5, "benefit_multiplier": 1.8 }
+    }
+  }
+}
